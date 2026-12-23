@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-font-size: 16px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  font-size: var(--app-font-size);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Noto Sans Bengali', 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: 'kern' 1, 'liga' 1, 'clig' 1;
+}
+
+#root {
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+/* Android Safe Area Helpers */
+.pt-safe {
+  padding-top: max(0.5rem, var(--safe-top));
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, var(--safe-bottom));
+}
+
+.pb-safe-main {
+  padding-bottom: calc(5.5rem + var(--safe-bottom));
+}
+
+/* Tasmi (Recall) Blur Effect */
+.tasmi-blur {
+  filter: blur(6.5px);
+  user-select: none;
+  transition: filter 0.2s ease, opacity 0.2s ease;
+}
+
+.tasmi-revealed {
+  filter: none;
+  user-select: text;
+  transition: filter 0.2s ease;
+}
+
+/* Hide scrollbars on horizontal chip strips while preserving smooth touch scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

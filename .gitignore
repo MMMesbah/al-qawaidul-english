@@ -1,0 +1,16 @@
+# Dependencies & Web Build
+node_modules/
+dist/
+dist-ssr/
+*.local
+.DS_Store
+
+# Android & Gradle Build Outputs
+android/app/build/
+android/build/
+android/capacitor-cordova-android-plugins/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+*.apk
+*.aab

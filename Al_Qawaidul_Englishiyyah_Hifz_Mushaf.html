@@ -1,0 +1,2181 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>আল-কাওয়াইদুল ইংলিশিয়্যাহ — ১০ মঞ্জিল হিফজ মুসহাফ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #14532d;
+      --primary-hover: #166534;
+      --accent: #b45309;
+      --accent-bg: #fef3c7;
+      --bg: #fdfcf8;
+      --surface: #ffffff;
+      --surface-tint: #f2f7f4;
+      --surface-warm: #faf6ec;
+      --border: #cfe0d5;
+      --border-gold: #e5cfa3;
+      --text: #1c2421;
+      --muted: #4b5c53;
+      --base-font: 16px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: var(--base-font);
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Noto Sans Bengali', 'Inter', system-ui, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Sticky Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(20, 83, 45, 0.97);
+      color: #ffffff;
+      border-bottom: 3px solid var(--accent);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .topbar-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: 'Noto Serif Bengali', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: #fde68a;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      font-family: 'Noto Sans Bengali', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.1s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-active {
+      background: #d97706;
+      border-color: #fde68a;
+      color: #ffffff;
+    }
+
+    .btn-active:hover {
+      background: #b45309;
+    }
+
+    /* Progress Bar Strip */
+    .progress-strip {
+      background: var(--surface-tint);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .progress-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 8px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.85rem;
+    }
+
+    .progress-bar-wrap {
+      flex: 1;
+      min-width: 160px;
+      max-width: 340px;
+      height: 10px;
+      background: #d9e6de;
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #166534, #b45309);
+      border-radius: 99px;
+      transition: width 0.3s ease;
+    }
+
+    /* Manzil Navigation Pills */
+    .nav-wrap {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .manzil-nav {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .nav-pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--primary);
+      font-family: 'Noto Sans Bengali', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-pill:hover {
+      background: var(--surface-tint);
+      border-color: var(--primary);
+    }
+
+    .nav-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .nav-pill.done-pill {
+      border-color: #15803d;
+    }
+
+    .done-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #16a34a;
+    }
+
+    .nav-pill.active .done-dot {
+      background: #fde68a;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 60px 16px;
+    }
+
+    /* Recall Mode Banner */
+    .recall-banner {
+      display: none;
+      background: var(--accent-bg);
+      border: 1px solid var(--border-gold);
+      border-inline-start: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+      color: #78350f;
+    }
+
+    body.recall-mode .recall-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Manzil Section */
+    .manzil-section {
+      display: none;
+      animation: fadeIn 0.2s ease;
+    }
+
+    .manzil-section.visible {
+      display: block;
+    }
+
+    body.show-all .manzil-section {
+      display: block;
+      margin-bottom: 34px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .manzil-banner {
+      background: linear-gradient(135deg, #14532d 0%, #1b6b3a 100%);
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      border-bottom: 4px solid var(--accent);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .manzil-meta {
+      font-size: 0.82rem;
+      color: #fde68a;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .manzil-title {
+      font-family: 'Noto Serif Bengali', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.35;
+    }
+
+    .mark-done-btn {
+      appearance: none;
+      border: 1.5px solid #fde68a;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-family: 'Noto Sans Bengali', sans-serif;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .mark-done-btn.is-done {
+      background: #16a34a;
+      border-color: #bbf7d0;
+    }
+
+    /* Ayat-Style Rule Card */
+    .rule-card {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--primary);
+      border-radius: 9px;
+      padding: 13px 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 1px 3px rgba(20, 83, 45, 0.05);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    body.recall-mode .rule-card {
+      cursor: pointer;
+    }
+
+    body.recall-mode .rule-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 2px 8px rgba(180, 83, 9, 0.12);
+    }
+
+    .ayat-badge {
+      background: var(--primary);
+      color: #ffffff;
+      font-family: 'Noto Serif Bengali', serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      min-width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 2px solid var(--border-gold);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .rule-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .rule-head {
+      font-family: 'Noto Serif Bengali', serif;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 5px;
+    }
+
+    .rule-line {
+      margin: 0 0 5px 0;
+      font-size: 0.96rem;
+    }
+
+    .tag-label {
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .en {
+      font-family: 'Inter', 'Noto Sans Bengali', sans-serif;
+      font-weight: 600;
+      color: #0f3d21;
+    }
+
+    .formula-pill {
+      display: inline-block;
+      background: var(--surface-tint);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 8px;
+      margin: 2px 0;
+      font-family: 'Inter', 'Noto Sans Bengali', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .example-box {
+      margin-top: 7px;
+      padding: 7px 11px;
+      background: var(--surface-warm);
+      border-inline-start: 3px solid var(--accent);
+      border-radius: 0 6px 6px 0;
+      font-size: 0.92rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .ex-label {
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .speak-btn {
+      appearance: none;
+      border: 1px solid var(--border-gold);
+      background: #ffffff;
+      color: var(--accent);
+      font-family: 'Noto Sans Bengali', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 99px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .speak-btn:hover {
+      background: var(--accent-bg);
+    }
+
+    /* Blur in Recall Mode */
+    body.recall-mode .recall-target {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter 0.2s ease;
+    }
+
+    body.recall-mode .rule-card.revealed .recall-target,
+    body.recall-mode tr.revealed .recall-target {
+      filter: none;
+      user-select: text;
+    }
+
+    ul.clean-list {
+      margin: 4px 0 6px 0;
+      padding-inline-start: 20px;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 4px;
+      font-size: 0.95rem;
+    }
+
+    h3.sub-heading {
+      font-family: 'Noto Serif Bengali', serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 20px 0 10px 0;
+      padding-bottom: 5px;
+      border-bottom: 2px solid var(--border-gold);
+    }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 10px 0 16px 0;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+    }
+
+    th, td {
+      padding: 9px 11px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    th {
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    tbody tr:nth-child(even) {
+      background: var(--surface-tint);
+    }
+
+    body.recall-mode tbody tr {
+      cursor: pointer;
+    }
+
+    /* Verb Group Filter */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .filter-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--primary);
+      font-family: 'Noto Sans Bengali', sans-serif;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Footer Nav Buttons */
+    .bottom-nav {
+      margin-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-step-btn {
+      appearance: none;
+      border: 1.5px solid var(--primary);
+      background: #ffffff;
+      color: var(--primary);
+      font-family: 'Noto Sans Bengali', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .nav-step-btn:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .nav-step-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    /* Tracker Checkboxes */
+    .track-chk {
+      width: 19px;
+      height: 19px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #14532d;
+      color: #ffffff;
+      padding: 9px 18px;
+      border-radius: 99px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 90;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Print Styles */
+    @media print {
+      .topbar, .progress-strip, .nav-wrap, .recall-banner, .bottom-nav, .speak-btn, .mark-done-btn, .filter-bar, .toast {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        font-size: 11pt;
+      }
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+      .manzil-section {
+        display: block !important;
+        margin-bottom: 24px;
+      }
+      .rule-card, tr {
+        break-inside: avoid;
+      }
+      .recall-target {
+        filter: none !important;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .rule-card {
+        flex-direction: column;
+        gap: 8px;
+      }
+      .manzil-title {
+        font-size: 1.15rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-title">আল-কাওয়াইদুল ইংলিশিয়্যাহ</span>
+        <span class="brand-sub">পূর্ণাঙ্গ ১০ মঞ্জিল হিফজ মুসহাফ • প্রতিদিন ৩০ মিনিটে ১ মঞ্জিল</span>
+      </div>
+      <div class="toolbar">
+        <button type="button" class="btn" id="btn-recall" title="না দেখে শোনানোর অনুশীলন">তাসমি মোড</button>
+        <button type="button" class="btn" id="btn-show-all" title="সব মঞ্জিল একসাথে দেখুন">সব মঞ্জিল</button>
+        <button type="button" class="btn" id="btn-font-dec" aria-label="ফন্ট ছোট করুন">অ-</button>
+        <button type="button" class="btn" id="btn-font-inc" aria-label="ফন্ট বড় করুন">অ+</button>
+        <button type="button" class="btn" id="btn-print">প্রিন্ট / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="progress-strip">
+    <div class="progress-inner">
+      <span id="progress-label"><strong>হিফজ অগ্রগতি:</strong> ০ / ১০ মঞ্জিল সম্পন্ন</span>
+      <div class="progress-bar-wrap" aria-label="হিফজ অগ্রগতি বার">
+        <div class="progress-bar-fill" id="progress-fill"></div>
+      </div>
+      <span id="today-hint" style="color: var(--muted);">আজকের পরামর্শ: ১ম মঞ্জিল দিয়ে শুরু করুন</span>
+    </div>
+  </div>
+
+  <nav class="nav-wrap" aria-label="মঞ্জিল নেভিগেশন">
+    <div class="manzil-nav" id="manzil-nav"></div>
+  </nav>
+
+  <main class="container">
+    <div class="recall-banner" id="recall-banner">
+      <span><strong>তাসমি (না দেখে শোনানো) মোড চালু:</strong> সূত্র ও উদাহরণ লুকানো আছে। যেকোনো কার্ড বা সারিতে ক্লিক করলে সেটি দেখা যাবে।</span>
+      <button type="button" class="btn btn-active" id="btn-reveal-all" style="font-size: 0.78rem; padding: 4px 10px;">সব দেখান / লুকান</button>
+    </div>
+
+    <!-- ==================== ১ম মঞ্জিল ==================== -->
+    <section class="manzil-section" id="manzil-1" data-manzil="1">
+      <div class="manzil-banner">
+        <div>
+          <div class="manzil-meta">দিন ১ • সবক: ১ম মঞ্জিল</div>
+          <h2 class="manzil-title">১ম মঞ্জিল: Parts of Speech (শব্দের পরিচয়, চিহ্ন ও অবস্থান)</h2>
+        </div>
+        <button type="button" class="mark-done-btn" data-done-btn="1">মুখস্থ সম্পন্ন চিহ্নিত করুন</button>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১</div>
+        <div class="rule-content">
+          <div class="rule-head">Noun (বিশেষ্য — নাম)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="tag-label">পরিচয়:</span> যা দ্বারা কোনো নাম বোঝায়।</p>
+            <p class="rule-line"><span class="tag-label">চেনার চিহ্ন (Suffix):</span> শব্দের শেষে <span class="en">tion, sion, ment, ness, hood, ship, dom, cy, ty, ce, th, er, or</span> থাকলে Noun হয়।</p>
+            <p class="rule-line"><span class="tag-label">অবস্থান:</span> বাক্যের Subject ও Object হিসেবে বসে। এছাড়া <span class="en">Article (a, an, the)</span>, <span class="en">Preposition (in, on, of)</span> এবং <span class="en">Possessive (my, your, his, her, their)</span>-এর পরে ১টি মাত্র শব্দ থাকলে তা নিশ্চিত Noun।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Honesty is the best policy. I need your help.</span> (সততাই সর্বোৎকৃষ্ট পন্থা। আমার তোমার সাহায্য প্রয়োজন।)</span>
+              <button type="button" class="speak-btn" data-speak="Honesty is the best policy. I need your help.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">২</div>
+        <div class="rule-content">
+          <div class="rule-head">Pronoun (সর্বনাম)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="tag-label">পরিচয়:</span> Noun-এর পরিবর্তে যা বসে।</p>
+            <p class="rule-line"><span class="tag-label">সূত্র:</span> মূল Verb-এর আগে <span class="en">Subject Form (I, we, you, he, she, they)</span>, আর Verb ও Preposition-এর পরে <span class="en">Object Form (me, us, you, him, her, them)</span> বসে। কিন্তু Noun-এর আগে সর্বদা <span class="en">Possessive Form (my, our, your, his, her, their)</span> বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He called me to see his book.</span> (সে তার বই দেখার জন্য আমাকে ডাকল।)</span>
+              <button type="button" class="speak-btn" data-speak="He called me to see his book.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৩</div>
+        <div class="rule-content">
+          <div class="rule-head">Adjective (বিশেষণ)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="tag-label">পরিচয়:</span> যা শুধু Noun বা Pronoun-এর দোষ, গুণ, অবস্থা ও সংখ্যা প্রকাশ করে।</p>
+            <p class="rule-line"><span class="tag-label">চেনার চিহ্ন:</span> শব্দের শেষে <span class="en">ful, less, ous, ive, able, ible, al, ic, ish, y, ant, ent</span> থাকলে Adjective হয়।</p>
+            <p class="rule-line"><span class="tag-label">অবস্থান:</span> Noun-এর ঠিক আগে (<span class="formula-pill">Article + Adjective + Noun</span>), অথবা Linking Verb (<span class="en">am, is, are, look, feel, become</span>)-এর পরে বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He is a brilliant student.</span> (সে একজন মেধাবী ছাত্র।)</span>
+              <button type="button" class="speak-btn" data-speak="He is a brilliant student.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৪</div>
+        <div class="rule-content">
+          <div class="rule-head">Verb (ক্রিয়া বা কাজ)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="tag-label">পরিচয়:</span> যা দ্বারা হওয়া, থাকা বা কোনো কাজ করা বোঝায়।</p>
+            <ul class="clean-list">
+              <li><strong>(ক) Be Verb:</strong> <span class="en">am, is, are, was, were, be, been, being</span></li>
+              <li><strong>(খ) Have Verb:</strong> <span class="en">have, has, had</span></li>
+              <li><strong>(গ) Do Verb:</strong> <span class="en">do, does, did</span></li>
+              <li><strong>(ঘ) Modal Verb:</strong> <span class="en">can, could, may, might, shall, should, will, would, must, need, dare</span></li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He can speak English fluently.</span> (সে সাবলীলভাবে ইংরেজি বলতে পারে।)</span>
+              <button type="button" class="speak-btn" data-speak="He can speak English fluently.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৫</div>
+        <div class="rule-content">
+          <div class="rule-head">Adverb (ক্রিয়া বিশেষণ)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="tag-label">পরিচয়:</span> যা Verb, Adjective বা অন্য Adverb-কে বর্ণনা করে। কাজটি কীভাবে, কখন, কোথায় হলো (<span class="en">How, When, Where</span>) দিয়ে প্রশ্ন করলে Adverb পাওয়া যায়।</p>
+            <p class="rule-line"><span class="tag-label">চেনার চিহ্ন:</span> <span class="formula-pill">Adjective + ly = Adverb</span> (দ্রষ্টব্য: <span class="en">Noun + ly = Adjective</span>; যেমন: <span class="en">friendly, motherly</span>)।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He runs quickly. He is very honest.</span> (সে দ্রুত দৌড়ায়। সে খুবই সৎ।)</span>
+              <button type="button" class="speak-btn" data-speak="He runs quickly. He is very honest.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৬</div>
+        <div class="rule-content">
+          <div class="rule-head">Preposition (সম্বন্ধসূচক অব্যয়)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="tag-label">পরিচয়:</span> যা Noun বা Pronoun-এর আগে বসে বাক্যের অন্য শব্দের সাথে সম্পর্ক তৈরি করে (<span class="en">in, on, at, to, for, from, with, by, of, about, without</span>)।</p>
+            <p class="rule-line"><span class="tag-label">গোল্ডেন সূত্র:</span> সাধারণ <span class="en">to</span> ব্যতীত পৃথিবীর সকল Preposition-এর পরে Verb আসলে তার সাথে সরাসরি <span class="formula-pill">Verb + ing</span> যুক্ত হয়।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Thank you for helping me.</span> (আমাকে সাহায্য করার জন্য ধন্যবাদ।)</span>
+              <button type="button" class="speak-btn" data-speak="Thank you for helping me.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৭</div>
+        <div class="rule-content">
+          <div class="rule-head">Conjunction (সংযোজক অব্যয়)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="tag-label">পরিচয়:</span> যা দুটি শব্দ, ফ্রেজ বা বাক্যকে যুক্ত করে।</p>
+            <p class="rule-line"><span class="tag-label">Coordinating (ছন্দ — FANBOYS):</span> <span class="en">For, And, Nor, But, Or, Yet, So</span>।</p>
+            <p class="rule-line"><span class="tag-label">Subordinating:</span> <span class="en">Because, Since, As, Though, Although, If, Unless, Till, Until, Before, After</span>।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He is poor but honest.</span> (সে গরিব কিন্তু সৎ।)</span>
+              <button type="button" class="speak-btn" data-speak="He is poor but honest.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৮</div>
+        <div class="rule-content">
+          <div class="rule-head">Interjection (আবেগসূচক অব্যয়)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="tag-label">পরিচয়:</span> যা মনের আকস্মিক আনন্দ, দুঃখ বা বিস্ময় প্রকাশ করে (<span class="en">Hurrah!, Alas!, Bravo!, Oh!, Wow!, Fie!</span>)।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Hurrah! We have won the match.</span> (কী আনন্দ! আমরা খেলায় জিতেছি।)</span>
+              <button type="button" class="speak-btn" data-speak="Hurrah! We have won the match.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ২য় মঞ্জিল ==================== -->
+    <section class="manzil-section" id="manzil-2" data-manzil="2">
+      <div class="manzil-banner">
+        <div>
+          <div class="manzil-meta">দিন ২ • সবক: ২য় মঞ্জিল (সাত-সবক: ১ম মঞ্জিল)</div>
+          <h2 class="manzil-title">২য় মঞ্জিল: Tense-এর ১২টি সূত্র ও চেনার উপায় (বাক্যের প্রাণ)</h2>
+        </div>
+        <button type="button" class="mark-done-btn" data-done-btn="2">মুখস্থ সম্পন্ন চিহ্নিত করুন</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 21%;">Tense-এর নাম</th>
+              <th style="width: 31%;">মূল গঠন সূত্র (Structure)</th>
+              <th style="width: 24%;">চেনার উপায় (চিহ্ন)</th>
+              <th style="width: 24%;">আদর্শ উদাহরণ (Model)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>১. Present Indefinite</strong><br>সাধারণ বর্তমান</td>
+              <td class="recall-target"><span class="en">Subject + V1 + Obj</span><br>(3rd Person Singular হলে s/es)</td>
+              <td class="recall-target">চিরন্তন সত্য, অভ্যাস, <span class="en">always, daily, regularly, often, usually</span></td>
+              <td class="recall-target"><span class="en">He reads the Quran daily.</span> <button type="button" class="speak-btn" data-speak="He reads the Quran daily.">শুনুন</button></td>
+            </tr>
+            <tr>
+              <td><strong>২. Present Continuous</strong><br>চলমান বর্তমান</td>
+              <td class="recall-target"><span class="en">Subject + am / is / are + (V+ing) + Obj</span></td>
+              <td class="recall-target"><span class="en">now, right now, at this moment, at present, day by day</span></td>
+              <td class="recall-target"><span class="en">He is reading the Quran now.</span> <button type="button" class="speak-btn" data-speak="He is reading the Quran now.">শুনুন</button></td>
+            </tr>
+            <tr>
+              <td><strong>৩. Present Perfect</strong><br>পুরাঘটিত বর্তমান</td>
+              <td class="recall-target"><span class="en">Subject + have / has + V3 + Obj</span></td>
+              <td class="recall-target"><span class="en">just, just now, already, yet, ever, lately, recently</span></td>
+              <td class="recall-target"><span class="en">He has read the Quran already.</span> <button type="button" class="speak-btn" data-speak="He has read the Quran already.">শুনুন</button></td>
+            </tr>
+            <tr>
+              <td><strong>৪. Present Perf. Cont.</strong><br>পুরাঘটিত চলমান বর্তমান</td>
+              <td class="recall-target"><span class="en">Subject + have/has been + (V+ing) + since/for + সময়</span></td>
+              <td class="recall-target">নির্দিষ্ট সময় হতে (<span class="en">since</span>), মোট ধরে/ব্যাপী (<span class="en">for</span>)</td>
+              <td class="recall-target"><span class="en">He has been reading since morning.</span> <button type="button" class="speak-btn" data-speak="He has been reading since morning.">শুনুন</button></td>
+            </tr>
+            <tr>
+              <td><strong>৫. Past Indefinite</strong><br>সাধারণ অতীত</td>
+              <td class="recall-target"><span class="en">Subject + V2 + Obj</span></td>
+              <td class="recall-target"><span class="en">yesterday, ago, long ago, last night/week/year, once</span></td>
+              <td class="recall-target"><span class="en">He read (রেড) the Quran yesterday.</span> <button type="button" class="speak-btn" data-speak="He read the Quran yesterday.">শুনুন</button></td>
+            </tr>
+            <tr>
+              <td><strong>৬. Past Continuous</strong><br>চলমান অতীত</td>
+              <td class="recall-target"><span class="en">Subject + was / were + (V+ing) + Obj</span></td>
+              <td class="recall-target"><span class="en">then, at that moment, while + (was/were + V+ing)</span></td>
+              <td class="recall-target"><span class="en">He was reading the Quran then.</span> <button type="button" class="speak-btn" data-speak="He was reading the Quran then.">শুনুন</button></td>
+            </tr>
+            <tr>
+              <td><strong>৭. Past Perfect</strong><br>পুরাঘটিত অতীত</td>
+              <td class="recall-target">১ম কাজ: <span class="en">Sub + had + V3</span><br>২য় কাজ: <span class="en">Sub + V2</span></td>
+              <td class="recall-target"><span class="en">Before</span>-এর আগে <span class="en">had + V3</span>, <span class="en">After</span>-এর পরে <span class="en">had + V3</span></td>
+              <td class="recall-target"><span class="en">The patient had died before the doctor came.</span> <button type="button" class="speak-btn" data-speak="The patient had died before the doctor came.">শুনুন</button></td>
+            </tr>
+            <tr>
+              <td><strong>৮. Past Perf. Cont.</strong><br>পুরাঘটিত চলমান অতীত</td>
+              <td class="recall-target"><span class="en">Subject + had been + (V+ing) + since/for + সময়</span></td>
+              <td class="recall-target">অতীতে দুটি কাজের মধ্যে ১ম কাজটি কিছু সময় ধরে চলছিল বোঝাতে</td>
+              <td class="recall-target"><span class="en">He had been reading for an hour before I came.</span> <button type="button" class="speak-btn" data-speak="He had been reading for an hour before I came.">শুনুন</button></td>
+            </tr>
+            <tr>
+              <td><strong>৯. Future Indefinite</strong><br>সাধারণ ভবিষ্যৎ</td>
+              <td class="recall-target"><span class="en">Subject + shall / will + V1 + Obj</span></td>
+              <td class="recall-target"><span class="en">tomorrow, next day/week/month/year, in future</span></td>
+              <td class="recall-target"><span class="en">He will read the Quran tomorrow.</span> <button type="button" class="speak-btn" data-speak="He will read the Quran tomorrow.">শুনুন</button></td>
+            </tr>
+            <tr>
+              <td><strong>১০. Future Continuous</strong><br>চলমান ভবিষ্যৎ</td>
+              <td class="recall-target"><span class="en">Subject + shall/will be + (V+ing) + Obj</span></td>
+              <td class="recall-target">ভবিষ্যতে কোনো কাজ চলতে থাকবে বোঝাতে</td>
+              <td class="recall-target"><span class="en">He will be reading the Quran then.</span> <button type="button" class="speak-btn" data-speak="He will be reading the Quran then.">শুনুন</button></td>
+            </tr>
+            <tr>
+              <td><strong>১১. Future Perfect</strong><br>পুরাঘটিত ভবিষ্যৎ</td>
+              <td class="recall-target"><span class="en">Subject + shall/will have + V3 + Obj</span></td>
+              <td class="recall-target"><span class="en">by this time, by Monday, by 2027, by then</span></td>
+              <td class="recall-target"><span class="en">He will have finished the book by Monday.</span> <button type="button" class="speak-btn" data-speak="He will have finished the book by Monday.">শুনুন</button></td>
+            </tr>
+            <tr>
+              <td><strong>১২. Future Perf. Cont.</strong><br>পুরাঘটিত চলমান ভবিষ্যৎ</td>
+              <td class="recall-target"><span class="en">Subject + shall/will have been + (V+ing) + for + সময়</span></td>
+              <td class="recall-target">ভবিষ্যতে নির্দিষ্ট সময় ধরে কাজ চলতে থাকবে বোঝাতে</td>
+              <td class="recall-target"><span class="en">He will have been reading for two hours.</span> <button type="button" class="speak-btn" data-speak="He will have been reading for two hours.">শুনুন</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== ৩য় মঞ্জিল ==================== -->
+    <section class="manzil-section" id="manzil-3" data-manzil="3">
+      <div class="manzil-banner">
+        <div>
+          <div class="manzil-meta">দিন ৩ • সবক: ৩য় মঞ্জিল (সাত-সবক: ১ম–২য় মঞ্জিল)</div>
+          <h2 class="manzil-title">৩য় মঞ্জিল: Right Form of Verbs-এর ১২টি গোল্ডেন রুলস</h2>
+        </div>
+        <button type="button" class="mark-done-btn" data-done-btn="3">মুখস্থ সম্পন্ন চিহ্নিত করুন</button>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১</div>
+        <div class="rule-content">
+          <div class="rule-head">Modal Verb-এর সূত্র</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="en">Can, could, may, might, shall, should, will, would, must, had better, would rather, let, need not, dare not</span> এবং <span class="en">to</span>-এর পরে সর্বদা <span class="formula-pill">V1 (Base form)</span> বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">You had better go home now.</span> (তোমার এখন বরং বাড়ি যাওয়াই ভালো।)</span>
+              <button type="button" class="speak-btn" data-speak="You had better go home now.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">২</div>
+        <div class="rule-content">
+          <div class="rule-head">Modal Passive-এর সূত্র</div>
+          <div class="recall-target">
+            <p class="rule-line">যেকোনো <span class="en">Modal Verb + be</span> এবং <span class="en">to be</span> বা <span class="en">having</span>-এর পরে সর্বদা মূল Verb-এর <span class="formula-pill">V3 (Past Participle)</span> বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">The work must be done immediately.</span> (কাজটি অবশ্যই তৎক্ষণাৎ করতে হবে।)</span>
+              <button type="button" class="speak-btn" data-speak="The work must be done immediately.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৩</div>
+        <div class="rule-content">
+          <div class="rule-head">Have / Get Verb-এর সূত্র</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="en">Have, has, had, having, get, got, getting, being</span>—এদের পরে মূল Verb আসলে সর্বদা <span class="formula-pill">V3</span> হয়।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">I have finished my lesson.</span> (আমি আমার পড়া শেষ করেছি।)</span>
+              <button type="button" class="speak-btn" data-speak="I have finished my lesson.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৪</div>
+        <div class="rule-content">
+          <div class="rule-head">ব্যতিক্রমী To + ing (৮টি ফ্রেজ)</div>
+          <div class="recall-target">
+            <p class="rule-line">সাধারণ <span class="en">to</span>-এর পরে V1 বসে। কিন্তু ৮টি ফ্রেজ— <span class="en">with a view to, look forward to, be used to, get used to, accustomed to, addicted to, devoted to, object to</span>—এদের পরে সর্বদা <span class="formula-pill">Verb + ing</span> বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">I went there with a view to learning English.</span> (আমি ইংরেজি শেখার উদ্দেশ্যে সেখানে গিয়েছিলাম।)</span>
+              <button type="button" class="speak-btn" data-speak="I went there with a view to learning English.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৫</div>
+        <div class="rule-content">
+          <div class="rule-head">Gerund / V+ing-এর সূত্র</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="en">Mind, worth, cannot help, could not help, feel like, stop, avoid, enjoy, finish, practice, deny, admit, suggest</span>—এই শব্দগুলোর পরে সরাসরি <span class="formula-pill">Verb + ing</span> বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Would you mind opening the door?</span> (দয়া করে দরজাটা একটু খুলবেন?)</span>
+              <button type="button" class="speak-btn" data-speak="Would you mind opening the door?">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৬</div>
+        <div class="rule-content">
+          <div class="rule-head">It is high time-এর সূত্র</div>
+          <div class="recall-target">
+            <p class="rule-line">বাক্যে <span class="en">It is time, It is high time, wish, fancy</span> থাকলে এর পরের Subject-এর পর সর্বদা <span class="formula-pill">V2 (Past form)</span> বসে। (কিন্তু <span class="en">It is time</span>-এর পর Subject না থেকে সরাসরি <span class="en">to</span> থাকলে <span class="formula-pill">to + V1</span> হয়)।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">It is high time we changed our bad habits.</span> (আমাদের বদঅভ্যাস বদলানোর এখনই উপযুক্ত সময়।)</span>
+              <button type="button" class="speak-btn" data-speak="It is high time we changed our bad habits.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৭</div>
+        <div class="rule-content">
+          <div class="rule-head">As if / As though-এর জোড়া সূত্র</div>
+          <div class="recall-target">
+            <p class="rule-line">আগের অংশ Present Indefinite হলে → পরের অংশ <span class="formula-pill">V2</span> (Be verb হলে যেকোনো Subject-এর পর সর্বদা <span class="en">were</span>)। আর আগের অংশ Past Indefinite (V2) হলে → পরের অংশ <span class="formula-pill">had + V3</span>।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He talks as if he knew everything / he were a king.</span> (সে এমনভাবে কথা বলে যেন সে সব জানে / রাজা।)</span>
+              <button type="button" class="speak-btn" data-speak="He talks as if he knew everything.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৮</div>
+        <div class="rule-content">
+          <div class="rule-head">Since-এর জোড়া সূত্র</div>
+          <div class="recall-target">
+            <p class="rule-line">বাক্যের মাঝখানে <span class="en">Since</span> থাকলে— আগের অংশ Present Indefinite/Perfect হলে পরের অংশ <span class="formula-pill">V2</span>; আর আগের অংশ Past Indefinite (V2) হলে পরের অংশ <span class="formula-pill">had + V3</span>।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Ten years have passed since I met you.</span> (তোমার সাথে দেখা হওয়ার পর দশ বছর কেটে গেছে।)</span>
+              <button type="button" class="speak-btn" data-speak="Ten years have passed since I met you.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৯</div>
+        <div class="rule-content">
+          <div class="rule-head">Lest-এর সূত্র (পাছে ভয় হয় যে)</div>
+          <div class="recall-target">
+            <p class="rule-line">বাক্যে <span class="en">Lest</span> থাকলে এর পরের অংশে Subject-এর পরে সর্বদা <span class="formula-pill">should / might + V1</span> বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Walk fast lest you should miss the train.</span> (দ্রুত হাঁটো, পাছে ট্রেনটি মিস না করো।)</span>
+              <button type="button" class="speak-btn" data-speak="Walk fast lest you should miss the train.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১০</div>
+        <div class="rule-content">
+          <div class="rule-head">No sooner... than / Scarcely / Hardly</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="en">No sooner had... than</span>, <span class="en">Scarcely had... when</span>, <span class="en">Hardly had... when/before</span> থাকলে— ১ম অংশে <span class="formula-pill">had + Sub + V3</span> এবং ২য় অংশে সর্বদা <span class="formula-pill">V2 (Past Indefinite)</span> বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">No sooner had we reached the station than the train left.</span></span>
+              <button type="button" class="speak-btn" data-speak="No sooner had we reached the station than the train left.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১১</div>
+        <div class="rule-content">
+          <div class="rule-head">Causative Verb (অন্যকে দিয়ে কাজ করানো)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="en">Make, Let, Help</span>-এর পরে (ব্যক্তি বা বস্তু যাই থাকুক) সরাসরি <span class="formula-pill">V1</span> বসে। <span class="en">Get</span>-এর পরে ব্যক্তি থাকলে <span class="formula-pill">to + V1</span>, আর <span class="en">Have</span>-এর পরে ব্যক্তি থাকলে <span class="formula-pill">V1</span>। কিন্তু <span class="en">Get</span> বা <span class="en">Have</span>-এর পরে <strong>বস্তু (কাজ)</strong> থাকলে সর্বদা <span class="formula-pill">V3</span> বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He made me laugh. I got my car washed.</span></span>
+              <button type="button" class="speak-btn" data-speak="He made me laugh. I got my car washed.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১২</div>
+        <div class="rule-content">
+          <div class="rule-head">Conditionals (If-এর ৪টি শর্ত সূত্র)</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>(ক) Zero:</strong> <span class="en">If + Present → Present</span> (চিরন্তন সত্য)</li>
+              <li><strong>(খ) 1st:</strong> <span class="en">If + Present Indefinite (V1) → will / can / may + V1</span></li>
+              <li><strong>(গ) 2nd:</strong> <span class="en">If + Past Indefinite (V2 / were) → would / could / might + V1</span></li>
+              <li><strong>(ঘ) 3rd:</strong> <span class="en">If + Past Perfect (had + V3) → would / could / might + have + V3</span></li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">If you had studied hard, you would have passed.</span></span>
+              <button type="button" class="speak-btn" data-speak="If you had studied hard, you would have passed.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ৪র্থ মঞ্জিল ==================== -->
+    <section class="manzil-section" id="manzil-4" data-manzil="4">
+      <div class="manzil-banner">
+        <div>
+          <div class="manzil-meta">দিন ৪ • সবক: ৪র্থ মঞ্জিল (সাত-সবক: ২য়–৩য় মঞ্জিল)</div>
+          <h2 class="manzil-title">৪র্থ মঞ্জিল: Subject-Verb Agreement (সিঙ্গুলার-প্লুরাল নির্ণয়ের ৮টি সূত্র)</h2>
+        </div>
+        <button type="button" class="mark-done-btn" data-done-btn="4">মুখস্থ সম্পন্ন চিহ্নিত করুন</button>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১</div>
+        <div class="rule-content">
+          <div class="rule-head">একক শব্দ সূত্র</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="en">Each, Every, Either, Neither, One of the, Everyone, Everybody, Someone, Somebody, Nobody, No one, Nothing, Anything</span>—এদের পরে Noun/Pronoun প্লুরাল হলেও Verb সর্বদা <span class="formula-pill">Singular (is / was / has / V+s)</span> হয়।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">One of my friends is a doctor. Everybody loves him.</span></span>
+              <button type="button" class="speak-btn" data-speak="One of my friends is a doctor. Everybody loves him.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">২</div>
+        <div class="rule-content">
+          <div class="rule-head">সংযোজক শব্দ (১ম সাবজেক্ট প্রধান)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="en">With, together with, along with, as well as, accompanied by, in addition to, and not</span> দ্বারা দুটি Subject যুক্ত হলে <span class="formula-pill">১ম Subject অনুযায়ী Verb</span> বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He as well as his brothers is guilty.</span></span>
+              <button type="button" class="speak-btn" data-speak="He as well as his brothers is guilty.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৩</div>
+        <div class="rule-content">
+          <div class="rule-head">অথবা শব্দ (২য় সাবজেক্ট প্রধান)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="en">Either...or, Neither...nor, Not only...but also</span> দ্বারা দুটি Subject যুক্ত হলে <span class="formula-pill">২য় (Verb-এর কাছের) Subject অনুযায়ী Verb</span> বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Neither the teacher nor the students were present.</span></span>
+              <button type="button" class="speak-btn" data-speak="Neither the teacher nor the students were present.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৪</div>
+        <div class="rule-content">
+          <div class="rule-head">দূরত্ব, ওজন ও অর্থ</div>
+          <div class="recall-target">
+            <p class="rule-line">নির্দিষ্ট দূরত্ব, ওজন, সময়, অর্থ বা বই/দেশের নাম দেখতে Plural মনে হলেও একক পরিমাণ বোঝালে Verb সর্বদা <span class="formula-pill">Singular</span> হয়।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Fifty miles is a long distance. The United States is a big country.</span></span>
+              <button type="button" class="speak-btn" data-speak="Fifty miles is a long distance. The United States is a big country.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৫</div>
+        <div class="rule-content">
+          <div class="rule-head">A number vs The number</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="en">A number of + Plural Noun</span> হলে Verb হয় <span class="formula-pill">Plural (are / were / have)</span>।<br>কিন্তু <span class="en">The number of + Plural Noun</span> হলে Verb হয় <span class="formula-pill">Singular (is / was / has)</span>।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">A number of boys are playing, but the number of girls is small.</span></span>
+              <button type="button" class="speak-btn" data-speak="A number of boys are playing, but the number of girls is small.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৬</div>
+        <div class="rule-content">
+          <div class="rule-head">The + Adjective (জাতি বা শ্রেণি)</div>
+          <div class="recall-target">
+            <p class="rule-line">Adjective-এর আগে <span class="en">The</span> বসলে (<span class="en">The poor, The rich, The pious, The blind</span>) তা দ্বারা পুরো জাতিকে বোঝায় এবং এর পরে সর্বদা <span class="formula-pill">Plural Verb</span> বসে।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">The pious are always happy.</span> (ধার্মিকেরা সর্বদা সুখী।)</span>
+              <button type="button" class="speak-btn" data-speak="The pious are always happy.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৭</div>
+        <div class="rule-content">
+          <div class="rule-head">Infinitive ও Gerund সাবজেক্ট</div>
+          <div class="recall-target">
+            <p class="rule-line">বাক্যের শুরুতে <span class="en">Verb+ing (Gerund)</span> বা <span class="en">To+V1 (Infinitive)</span> যদি পুরো বাক্যের Subject হয়, তবে Verb সর্বদা <span class="formula-pill">Singular</span> হয়।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Walking is a good exercise.</span> (হাঁটা একটি ভালো ব্যায়াম।)</span>
+              <button type="button" class="speak-btn" data-speak="Walking is a good exercise.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৮</div>
+        <div class="rule-content">
+          <div class="rule-head">ভগ্নাংশ ও শতাংশ (Fraction)</div>
+          <div class="recall-target">
+            <p class="rule-line">ভগ্নাংশ (<span class="en">One-third, Two-thirds</span>) বা শতাংশ (<span class="en">Percent</span>) এবং <span class="en">All, Some, Most of the</span>-এর পরে Noun-টি Uncountable/Singular হলে <span class="formula-pill">Singular Verb</span>, আর Plural হলে <span class="formula-pill">Plural Verb</span> হয়।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Two-thirds of the water is pure. Two-thirds of the mangoes are ripe.</span></span>
+              <button type="button" class="speak-btn" data-speak="Two-thirds of the water is pure. Two-thirds of the mangoes are ripe.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ৫ম মঞ্জিল ==================== -->
+    <section class="manzil-section" id="manzil-5" data-manzil="5">
+      <div class="manzil-banner">
+        <div>
+          <div class="manzil-meta">দিন ৫ • সবক: ৫ম মঞ্জিল (সাত-সবক: ৩য়–৪র্থ মঞ্জিল)</div>
+          <h2 class="manzil-title">৫ম মঞ্জিল: Voice Change ও Narration (পরিবর্তন সূত্র)</h2>
+        </div>
+        <button type="button" class="mark-done-btn" data-done-btn="5">মুখস্থ সম্পন্ন চিহ্নিত করুন</button>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১</div>
+        <div class="rule-content">
+          <div class="rule-head">Voice Change-এর ৫টি ধাপ (Active → Passive)</div>
+          <div class="recall-target">
+            <p class="rule-line">(১) Object-কে Subject বানাবো + (২) Tense অনুযায়ী সাহায্যকারী Verb বসাবো + (৩) মূল Verb-এর <span class="en">V3</span> বসাবো + (৪) Preposition হিসেবে <span class="en">by</span> বসাবো + (৫) Subject-কে Object বানাবো।</p>
+            <p class="rule-line"><span class="tag-label">ব্যতিক্রম (by না বসে):</span> <span class="en">known to, annoyed with, surprised at, satisfied with, filled with, pleased with, worried about</span>।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">I know him → He is known to me.</span></span>
+              <button type="button" class="speak-btn" data-speak="I know him. He is known to me.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">২</div>
+        <div class="rule-content">
+          <div class="rule-head">Passive সাহায্যকারী Verb ছন্দ</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>(ক) Indefinite:</strong> <span class="en">am/is/are</span> (Present), <span class="en">was/were</span> (Past), <span class="en">shall be/will be</span> (Future) + <strong>V3</strong></li>
+              <li><strong>(খ) Continuous:</strong> <span class="en">am/is/are + being</span> (Present), <span class="en">was/were + being</span> (Past) + <strong>V3</strong></li>
+              <li><strong>(গ) Perfect:</strong> <span class="en">have/has + been</span> (Present), <span class="en">had been</span> (Past), <span class="en">will have been</span> (Future) + <strong>V3</strong></li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He is writing a letter → A letter is being written by him.</span></span>
+              <button type="button" class="speak-btn" data-speak="A letter is being written by him.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৩</div>
+        <div class="rule-content">
+          <div class="rule-head">প্রশ্ন ও আদেশ বাক্যের Passive</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="tag-label">Who থাকলে:</span> <span class="formula-pill">By whom + Aux + Sub + V3?</span> &nbsp; <span class="tag-label">Whom থাকলে:</span> <span class="formula-pill">Who + Aux + V3 + by + Obj?</span></p>
+            <p class="rule-line"><span class="tag-label">Imperative (আদেশ/উপদেশ):</span> <span class="formula-pill">Let + Object + be + V3</span> (নিষেধ হলে <span class="en">Let not</span>)।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Do the work → Let the work be done.</span></span>
+              <button type="button" class="speak-btn" data-speak="Do the work. Let the work be done.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৪</div>
+        <div class="rule-content">
+          <div class="rule-head">Narration-এর টেনস পরিবর্তন সূত্র</div>
+          <div class="recall-target">
+            <p class="rule-line">বাইরে Past Tense (<span class="en">said</span>) থাকলে ভেতরের সকল Present Tense বদলে সমগোত্রীয় Past Tense হবে। ভেতরে Past Indefinite (<span class="en">V2</span>) থাকলে বদলে Past Perfect (<span class="en">had + V3</span>) হবে। ভেতরে <span class="en">will/can/may</span> থাকলে বদলে <span class="en">would/could/might</span> হবে। (কিন্তু চিরন্তন সত্য হলে Tense বদলাবে না)।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He said, 'I went home' → He said that he had gone home.</span></span>
+              <button type="button" class="speak-btn" data-speak="He said that he had gone home.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৫</div>
+        <div class="rule-content">
+          <div class="rule-head">Narration-এর ৫ প্রকার বাক্যের সংযোজক</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>(১) Assertive:</strong> <span class="en">told + that</span></li>
+              <li><strong>(২) Interrogative:</strong> <span class="en">asked + if/whether</span> (WH শব্দ থাকলে সেটিই বসবে) + <span class="en">Subject + Verb</span></li>
+              <li><strong>(৩) Imperative:</strong> <span class="en">ordered/advised/requested + to + V1</span> (নিষেধ হলে <span class="en">forbade + to</span> বা <span class="en">not to + V1</span>)</li>
+              <li><strong>(৪) Let us থাকলে:</strong> <span class="en">proposed that + they should + V1</span></li>
+              <li><strong>(৫) Optative / Exclamatory:</strong> <span class="en">prayed / exclaimed with joy বা sorrow + that</span></li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He said to me, 'Are you ill?' → He asked me if I was ill.</span></span>
+              <button type="button" class="speak-btn" data-speak="He asked me if I was ill.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৬</div>
+        <div class="rule-content">
+          <div class="rule-head">Narration-এর নৈকট্যসূচক শব্দ পরিবর্তন</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="en">Now → then</span> • <span class="en">Today → that day</span> • <span class="en">Tomorrow → the next day</span> • <span class="en">Yesterday → the previous day</span> • <span class="en">Ago → before</span> • <span class="en">This → that</span> • <span class="en">These → those</span> • <span class="en">Here → there</span> • <span class="en">Come → go</span> • <span class="en">Thus → so</span>।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He said, 'I am busy now' → He said that he was busy then.</span></span>
+              <button type="button" class="speak-btn" data-speak="He said that he was busy then.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ৬ষ্ঠ মঞ্জিল ==================== -->
+    <section class="manzil-section" id="manzil-6" data-manzil="6">
+      <div class="manzil-banner">
+        <div>
+          <div class="manzil-meta">দিন ৬ • সবক: ৬ষ্ঠ মঞ্জিল (সাত-সবক: ৪র্থ–৫ম মঞ্জিল)</div>
+          <h2 class="manzil-title">৬ষ্ঠ মঞ্জিল: Sentence Transformation ও Degree (রূপান্তর চার্ট)</h2>
+        </div>
+        <button type="button" class="mark-done-btn" data-done-btn="6">মুখস্থ সম্পন্ন চিহ্নিত করুন</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 19%;">বাক্যের অর্থ / ভাব</th>
+              <th style="width: 27%;">Simple (১টি Finite Verb)</th>
+              <th style="width: 27%;">Complex (Main + Sub Clause)</th>
+              <th style="width: 27%;">Compound (And / But / Or)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>১. যদিও</strong> (বিপরীত)</td>
+              <td class="recall-target"><span class="en">In spite of / Despite + (Possessive + V+ing / Noun)</span></td>
+              <td class="recall-target"><span class="en">Though / Although + Sub + Verb</span></td>
+              <td class="recall-target"><span class="en">Sub + Verb + but + ...</span></td>
+            </tr>
+            <tr>
+              <td><strong>২. কারণ</strong> (ফলাফল)</td>
+              <td class="recall-target"><span class="en">Because of / On account of + (V+ing / Noun)</span></td>
+              <td class="recall-target"><span class="en">Since / As / Because + Sub + Verb</span></td>
+              <td class="recall-target"><span class="en">Sub + Verb + and so / therefore + ...</span></td>
+            </tr>
+            <tr>
+              <td><strong>৩. এতই... যে</strong> (অক্ষমতা)</td>
+              <td class="recall-target"><span class="en">Sub + Verb + too + Adj + to + V1</span></td>
+              <td class="recall-target"><span class="en">Sub + Verb + so + Adj + that + Sub + cannot/could not + V1</span></td>
+              <td class="recall-target"><span class="en">Sub + Verb + very + Adj + and + cannot/could not + V1</span></td>
+            </tr>
+            <tr>
+              <td><strong>৪. উদ্দেশ্য</strong> (যাতে করে)</td>
+              <td class="recall-target"><span class="en">To / In order to + V1</span></td>
+              <td class="recall-target"><span class="en">So that / In order that + Sub + can/could/may/might + V1</span></td>
+              <td class="recall-target"><span class="en">Sub + want to + V1 + and so + ...</span></td>
+            </tr>
+            <tr>
+              <td><strong>৫. শর্ত</strong> (হ্যাঁ-বোধক)</td>
+              <td class="recall-target"><span class="en">By + (Verb + ing)</span></td>
+              <td class="recall-target"><span class="en">If + Sub + Verb (Affirmative)</span></td>
+              <td class="recall-target"><span class="en">Imperative (V1) + and + Sub + will + V1</span></td>
+            </tr>
+            <tr>
+              <td><strong>৬. শর্ত</strong> (না-বোধক)</td>
+              <td class="recall-target"><span class="en">Without + (Verb + ing)</span></td>
+              <td class="recall-target"><span class="en">Unless + Sub + Verb (বা If + do not)</span></td>
+              <td class="recall-target"><span class="en">Imperative (V1) + or + Sub + will + V1</span></td>
+            </tr>
+            <tr>
+              <td><strong>৭. সময়</strong> (একই সাথে ২ কাজ)</td>
+              <td class="recall-target"><span class="en">Verb + ing / At the time of + (V+ing)</span></td>
+              <td class="recall-target"><span class="en">When / While / As + Sub + Verb</span></td>
+              <td class="recall-target"><span class="en">Sub + Verb + and + Sub + Verb</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১</div>
+        <div class="rule-content">
+          <div class="rule-head">Affirmative থেকে Negative করার ৪টি মূল সূত্র</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>(১) Only / Alone:</strong> ব্যক্তি হলে <span class="en">None but</span>, বস্তু হলে <span class="en">Nothing but</span>, সংখ্যা হলে <span class="en">Not more than / Not less than</span>।</li>
+              <li><strong>(২) Must / Have to:</strong> <span class="en">Cannot but + V1</span> অথবা <span class="en">Cannot help + V+ing</span>।</li>
+              <li><strong>(৩) Every:</strong> <span class="en">There is no ... but + Verb</span>।</li>
+              <li><strong>(৪) Always:</strong> <span class="en">Never + বিপরীত শব্দ</span>।</li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Only Allah can help us → None but Allah can help us.</span></span>
+              <button type="button" class="speak-btn" data-speak="None but Allah can help us.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">২</div>
+        <div class="rule-content">
+          <div class="rule-head">Degree পরিবর্তনের ৩টি প্রধান সূত্র (Positive ↔ Comparative ↔ Superlative)</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>(১) একক শ্রেষ্ঠত্ব:</strong> <span class="en">No other + ... + as/so + Pos + as</span> ↔ <span class="en">Comp + than any other</span> ↔ <span class="en">The + Superlative</span></li>
+              <li><strong>(২) অনেকের মধ্যে অন্যতম:</strong> <span class="en">Very few + (Plural) + as + Pos + as</span> ↔ <span class="en">Comp + than most other (Plural)</span> ↔ <span class="en">One of the + Superlative (Plural)</span></li>
+              <li><strong>(৩) দুটির মধ্যে তুলনা:</strong> <span class="en">Pos (as...as)</span> ↔ <span class="en">Comp (Not + er + than)</span></li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">No other boy is as good as he ↔ He is better than any other boy ↔ He is the best boy.</span></span>
+              <button type="button" class="speak-btn" data-speak="He is the best boy.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ৭ম মঞ্জিল ==================== -->
+    <section class="manzil-section" id="manzil-7" data-manzil="7">
+      <div class="manzil-banner">
+        <div>
+          <div class="manzil-meta">দিন ৭ • সবক: ৭ম মঞ্জিল (সাত-সবক: ৫ম–৬ষ্ঠ মঞ্জিল)</div>
+          <h2 class="manzil-title">৭ম মঞ্জিল: Preposition, Article ও Tag Question-এর চিরন্তন সূত্র</h2>
+        </div>
+        <button type="button" class="mark-done-btn" data-done-btn="7">মুখস্থ সম্পন্ন চিহ্নিত করুন</button>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১</div>
+        <div class="rule-content">
+          <div class="rule-head">Preposition — সময় ও স্থানের ত্রিভুজ সূত্র (AT, ON, IN)</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>AT:</strong> ঘড়ির নির্দিষ্ট সময় (<span class="en">at 5 PM</span>), ছোট স্থান/মহল্লা (<span class="en">at Molenga, at Shyamnagar</span>), রাত/দুপুর (<span class="en">at night, at noon</span>), বয়স ও মূল্য (<span class="en">at 20, at 50 taka</span>)।</li>
+              <li><strong>ON:</strong> বার ও তারিখের আগে (<span class="en">on Friday, on 16th December</span>), কোনো তলের ওপরে স্পর্শ করে থাকলে (<span class="en">on the table</span>), যানবাহনে চলাচলযোগ্য মেঝে থাকলে (<span class="en">on a bus/train</span>)।</li>
+              <li><strong>IN:</strong> মাস, বছর, ঋতু ও শতাব্দীর আগে (<span class="en">in October, in 2026, in winter</span>), বড় শহর বা দেশের আগে (<span class="en">in Satkhira, in Bangladesh</span>), সকাল/বিকাল (<span class="en">in the morning</span>), বদ্ধ ছোট গাড়ি (<span class="en">in a car/taxi</span>)।</li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He was born at 8 AM on Friday in October in 2005.</span></span>
+              <button type="button" class="speak-btn" data-speak="He was born at 8 AM on Friday in October in 2005.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">২</div>
+        <div class="rule-content">
+          <div class="rule-head">Preposition-এর ৫টি সূক্ষ্ম পার্থক্য সূত্র</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>(১)</strong> দুইয়ের মধ্যে হলে <span class="en">Between</span>, অনেকের মধ্যে হলে <span class="en">Among</span>।</li>
+              <li><strong>(২)</strong> পাশে বোঝাতে <span class="en">Beside</span>, আর 'এছাড়াও/অধিকন্তু' বোঝাতে <span class="en">Besides</span>।</li>
+              <li><strong>(৩)</strong> ব্যক্তি দ্বারা কাজ হলে <span class="en">By</span>, আর বস্তু বা যন্ত্র দিয়ে কাজ হলে <span class="en">With</span>।</li>
+              <li><strong>(৪)</strong> ভেতরে স্থির থাকলে <span class="en">In</span>, আর বাইরে থেকে ভেতরে গতিশীল হয়ে প্রবেশ করলে <span class="en">Into</span>।</li>
+              <li><strong>(৫)</strong> নির্দিষ্ট মেয়াদ/মোট সময় হলে <span class="en">For</span> (<span class="en">for two hours</span>), শুরুর বিন্দু হলে <span class="en">Since</span> (<span class="en">since morning</span>), এবং ভবিষ্যতে নির্দিষ্ট সময়ের মধ্যে শেষ হওয়া বোঝালে <span class="en">By / Within</span>।</li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Divide the mangoes between the two boys, or among all the boys.</span></span>
+              <button type="button" class="speak-btn" data-speak="Divide the mangoes between the two boys, or among all the boys.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-heading">৩০টি সর্বাধিক ব্যবহৃত Appropriate Preposition (এক নিঃশ্বাসে মুখস্থ করার ছন্দ)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 50%;">১–১৫ (শব্দ + Preposition ও অর্থ)</th>
+              <th style="width: 50%;">১৬–৩০ (শব্দ + Preposition ও অর্থ)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="recall-target">১. <span class="en">Abide by</span> — মেনে চলা</td><td class="recall-target">১৬. <span class="en">Die for</span> — দেশের জন্য মরা</td></tr>
+            <tr><td class="recall-target">২. <span class="en">Absented from</span> — অনুপস্থিত</td><td class="recall-target">১৭. <span class="en">Fond of</span> — প্রিয়</td></tr>
+            <tr><td class="recall-target">৩. <span class="en">Accused of</span> — অভিযুক্ত</td><td class="recall-target">১৮. <span class="en">Full of</span> — পূর্ণ</td></tr>
+            <tr><td class="recall-target">৪. <span class="en">Addicted to</span> — মন্দ কাজে আসক্ত</td><td class="recall-target">১৯. <span class="en">Good at</span> — দক্ষ</td></tr>
+            <tr><td class="recall-target">৫. <span class="en">Devoted to</span> — ভালো কাজে নিবেদিত</td><td class="recall-target">২০. <span class="en">Weak in</span> — অদক্ষ</td></tr>
+            <tr><td class="recall-target">৬. <span class="en">Afraid of</span> — ভীত</td><td class="recall-target">২১. <span class="en">Insist on</span> — জেদ করা</td></tr>
+            <tr><td class="recall-target">৭. <span class="en">Agree with</span> — ব্যক্তির সাথে একমত</td><td class="recall-target">২২. <span class="en">Junior / Senior / Superior / Prior to</span> — চেয়ে ছোট/বড়/শ্রেষ্ঠ</td></tr>
+            <tr><td class="recall-target">৮. <span class="en">Agree to</span> — প্রস্তাবে একমত</td><td class="recall-target">২৩. <span class="en">Laugh at</span> — ঠাট্টা করা</td></tr>
+            <tr><td class="recall-target">৯. <span class="en">Angry with</span> — ব্যক্তির ওপর রাগান্বিত</td><td class="recall-target">২৪. <span class="en">Listen to</span> — শোনা</td></tr>
+            <tr><td class="recall-target">১০. <span class="en">Capable of</span> — সক্ষম</td><td class="recall-target">২৫. <span class="en">Look at</span> — তাকানো</td></tr>
+            <tr><td class="recall-target">১১. <span class="en">Consist of</span> — গঠিত হওয়া</td><td class="recall-target">২৬. <span class="en">Look after</span> — দেখাশোনা করা</td></tr>
+            <tr><td class="recall-target">১২. <span class="en">Consist in</span> — নিহিত থাকা</td><td class="recall-target">২৭. <span class="en">Look for</span> — খোঁজা</td></tr>
+            <tr><td class="recall-target">১৩. <span class="en">Depend on / Rely on</span> — নির্ভর করা</td><td class="recall-target">২৮. <span class="en">Proud of</span> — গর্বিত</td></tr>
+            <tr><td class="recall-target">১৪. <span class="en">Deprived of</span> — বঞ্চিত</td><td class="recall-target">২৯. <span class="en">Sure of</span> (নিশ্চিত) • <span class="en">Satisfied with</span> (সন্তুষ্ট)</td></tr>
+            <tr><td class="recall-target">১৫. <span class="en">Die of</span> (রোগে মরা) • <span class="en">Die from</span> (অতিরিক্ত কারণে মরা)</td><td class="recall-target">৩০. <span class="en">Suffer from</span> — ভোগা</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৩</div>
+        <div class="rule-content">
+          <div class="rule-head">Article (A, An, The)-এর ৩টি গোল্ডেন রুলস</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>(১) A ও An:</strong> শব্দের প্রথম অক্ষরের উচ্চারণ বাংলা স্বরবর্ণের (অ, আ, ই, এ, ও) মতো হলে <span class="en">An</span> (<span class="en">an honest man, an hour, an M.A.</span>)। ব্যঞ্জনবর্ণ বা 'ইউ' (U) ও 'ওয়া' (O)-এর মতো হলে <span class="en">A</span> (<span class="en">a university, a European, a one-taka note</span>)।</li>
+              <li><strong>(২) The:</strong> নদী, সাগর, মহাসাগর, পর্বতমালা, দ্বীপপুঞ্জ, ধর্মগ্রন্থ, সংবাদপত্র, জাহাজ, দিক এবং Superlative Degree-এর আগে সর্বদা <span class="en">The</span> বসে।</li>
+              <li><strong>(৩) Cross (X):</strong> ভাষার নাম, খেলার নাম, খাবারের নাম (Breakfast/Dinner), রোগ, সকাল-রাতের নাম ও Material/Abstract Noun-এর আগে সাধারণত কোনো Article বসে না।</li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He is an honest man who reads the Quran at X night.</span></span>
+              <button type="button" class="speak-btn" data-speak="He is an honest man who reads the Quran at night.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৪</div>
+        <div class="rule-content">
+          <div class="rule-head">Tag Question-এর ৫টি জাদুকরী সূত্র</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>(১)</strong> বাক্য হ্যাঁ-বোধক হলে Tag না-বোধক (<span class="en">n't</span>); বাক্য না-বোধক হলে Tag হ্যাঁ-বোধক।</li>
+              <li><strong>(২) ব্যতিক্রম:</strong> <span class="en">am I not → aren't I?</span> (বা <span class="en">ain't I?</span>); <span class="en">will not → won't</span>; <span class="en">shall not → shan't</span>; <span class="en">can not → can't</span>।</li>
+              <li><strong>(৩)</strong> <span class="en">Hardly, Scarcely, Rarely, Seldom, Few, Little, Never, Nothing</span> থাকলে বাক্যটি নিজেই Negative, তাই Tag হবে হ্যাঁ-বোধক।</li>
+              <li><strong>(৪)</strong> <span class="en">Everyone, Everybody, Someone, Nobody, None</span> থাকলে Subject হবে <span class="en">they</span> (<span class="en">Everyone loves him, don't they?</span>)। <span class="en">Nothing, Everything, Something</span> থাকলে Subject হবে <span class="en">it</span>।</li>
+              <li><strong>(৫)</strong> Imperative বাক্যে <span class="en">will you?</span> বা <span class="en">won't you?</span>; কিন্তু <span class="en">Let's</span> বা <span class="en">Let us</span> থাকলে সর্বদা <span class="en">shall we?</span>।</li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Let us memorize the grammar rules, shall we?</span></span>
+              <button type="button" class="speak-btn" data-speak="Let us memorize the grammar rules, shall we?">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ৮ম মঞ্জিল ==================== -->
+    <section class="manzil-section" id="manzil-8" data-manzil="8">
+      <div class="manzil-banner">
+        <div>
+          <div class="manzil-meta">দিন ৮ • সবক: ৮ম মঞ্জিল (সাত-সবক: ৬ষ্ঠ–৭ম মঞ্জিল)</div>
+          <h2 class="manzil-title">৮ম মঞ্জিল: Completing Sentence, Connectors ও WH-Questions</h2>
+        </div>
+        <button type="button" class="mark-done-btn" data-done-btn="8">মুখস্থ সম্পন্ন চিহ্নিত করুন</button>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১</div>
+        <div class="rule-content">
+          <div class="rule-head">Completing Sentence-এর ১০টি ছাঁচ সূত্র (এক নজরে)</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>(ক) Too... to:</strong> ব্যক্তিগত অক্ষমতায় <span class="en">too + adj + to + V1</span>; ভিন্ন Subject হলে <span class="en">too + adj + for + (me/him/us) + to + V1</span>।</li>
+              <li><strong>(খ) So... that:</strong> এতই... যে → <span class="en">Subject + can/could + not + V1</span>।</li>
+              <li><strong>(গ) So that / In order that:</strong> যাতে করে → <span class="en">Subject + can/could/may/might + V1</span>।</li>
+              <li><strong>(ঘ) Provided / Provided that / Providing that / In case:</strong> যদি (১ম অংশ Future হলে পরের অংশ Present Indefinite)।</li>
+              <li><strong>(ঙ) Unless ও Until/Till:</strong> এদের পরের অংশে কখনোই <span class="en">not</span> বসে না, সরাসরি Affirmative (<span class="en">Sub + Verb</span>) বসে।</li>
+              <li><strong>(চ) Would that / I wish / Were / Had:</strong> অপূর্ণ ইচ্ছা → পরের অংশে <span class="en">Sub + could + V1</span> অথবা <span class="en">Sub + were + Noun</span>।</li>
+              <li><strong>(ছ) Would you mind:</strong> সরাসরি <span class="en">(Verb + ing) + ?</span> বসে।</li>
+              <li><strong>(জ) Had better ও Would rather... than:</strong> এদের পরে সর্বদা <span class="en">V1</span> বসে।</li>
+              <li><strong>(ঝ) It is high time:</strong> এর পরে <span class="en">Subject + V2</span> বসে।</li>
+              <li><strong>(ঞ) প্রবাদ বাক্য:</strong> <span class="en">Time and tide wait for none</span> • <span class="en">A stitch in time saves nine</span> • <span class="en">All that glitters is not gold</span> • <span class="en">United we stand, divided we fall</span>।</li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">The tea is too hot for me to drink. Wait here until I come back.</span></span>
+              <button type="button" class="speak-btn" data-speak="The tea is too hot for me to drink. Wait here until I come back.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">২</div>
+        <div class="rule-content">
+          <div class="rule-head">Sentence Connectors (বাক্যের সংযোজক শব্দের ৬টি ক্যাটাগরি)</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>ক্রম বা ধারাবাহিকতা:</strong> <span class="en">Firstly, Secondly, Thirdly, Next, Then, Finally, Lastly</span></li>
+              <li><strong>অতিরিক্ত তথ্য যোগ:</strong> <span class="en">Besides, Moreover, Furthermore, In addition, Also, Both...and</span></li>
+              <li><strong>উদাহরণ দিতে:</strong> <span class="en">For example, For instance, Such as, Namely, In other words</span></li>
+              <li><strong>বিপরীত অর্থ বা তুলনা:</strong> <span class="en">On the other hand, On the contrary, But, Yet, Still, However, Nevertheless, Nonetheless, Instead, Whereas, While, Though, Although, Despite</span></li>
+              <li><strong>কারণ বোঝাতে:</strong> <span class="en">Because, Since, As, For, Due to, Owing to, Because of</span></li>
+              <li><strong>ফলাফল বা উপসংহার:</strong> <span class="en">So, Therefore, As a result, Consequently, Thus, Hence, In brief, In short, To sum up, In conclusion</span></li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He worked hard; therefore, he succeeded in life.</span></span>
+              <button type="button" class="speak-btn" data-speak="He worked hard; therefore, he succeeded in life.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৩</div>
+        <div class="rule-content">
+          <div class="rule-head">WH-Questions তৈরির নিখুঁত সূত্র</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="tag-label">মূল গঠন:</span> <span class="formula-pill">WH-Word + Auxiliary Verb (do/does/did/am/is/are/have/can/will) + Subject + Main Verb + বাকি অংশ + ?</span></p>
+            <ul class="clean-list">
+              <li><strong>পরিচয় ও কাজ:</strong> <span class="en">Who</span> (কে — ব্যক্তি সাবজেক্ট হলে সরাসরি Verb), <span class="en">Whom</span> (কাকে), <span class="en">Whose</span> (কার), <span class="en">What</span> (কী/পেশা)।</li>
+              <li><strong>সময়, স্থান ও কারণ:</strong> <span class="en">When</span> (কখন), <span class="en">Where</span> (কোথায়), <span class="en">Why</span> (কেন)।</li>
+              <li><strong>উপায় ও পরিমাণ:</strong> <span class="en">How</span> (কীভাবে/কেমন), <span class="en">How many</span> (কতগুলো), <span class="en">How much</span> (কতটুকু), <span class="en">How long</span> (কতক্ষণ), <span class="en">How far</span> (কতদূর), <span class="en">How often</span> (কতবার)।</li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">He goes to madrasah at 8 AM → When does he go to madrasah?</span></span>
+              <button type="button" class="speak-btn" data-speak="When does he go to madrasah?">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ৯ম মঞ্জিল ==================== -->
+    <section class="manzil-section" id="manzil-9" data-manzil="9">
+      <div class="manzil-banner">
+        <div>
+          <div class="manzil-meta">দিন ৯ • সবক: ৯ম মঞ্জিল (সাত-সবক: ৭ম–৮ম মঞ্জিল)</div>
+          <h2 class="manzil-title">৯ম মঞ্জিল: Modifiers, Punctuation ও Word Formation</h2>
+        </div>
+        <button type="button" class="mark-done-btn" data-done-btn="9">মুখস্থ সম্পন্ন চিহ্নিত করুন</button>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১</div>
+        <div class="rule-content">
+          <div class="rule-head">Modifiers (Pre-modifier ও Post-modifier-এর ৮টি সূত্র)</div>
+          <div class="recall-target">
+            <p class="rule-line">Noun-এর আগে বসে তথ্য দিলে <strong>Pre-modifier</strong>, আর পরে বসলে <strong>Post-modifier</strong>।</p>
+            <ul class="clean-list">
+              <li><strong>(ক) Pre-modify the noun →</strong> Adjective (<span class="en">a good boy</span>)</li>
+              <li><strong>(খ) Use a Noun-adjective →</strong> Noun-এর আগে আরেকটি Noun (<span class="en">a village doctor, a mango tree</span>)</li>
+              <li><strong>(গ) Determiner / Article / Quantifier →</strong> <span class="en">a, an, the, this, that, these, those, some, many, much, few, little, one, two</span></li>
+              <li><strong>(ঘ) Use a Possessive →</strong> <span class="en">my, our, your, his, her, their, its</span></li>
+              <li><strong>(ঙ) Use an Intensifier →</strong> <span class="en">very, really, extremely, so, quite, fully</span></li>
+              <li><strong>(চ) Present Participle →</strong> <span class="en">Verb + ing</span> (<span class="en">a running train, barking dogs</span>)</li>
+              <li><strong>(ছ) Past Participle →</strong> Verb-এর <span class="en">V3</span> (<span class="en">a polluted environment, a written letter</span>)</li>
+              <li><strong>(জ) Appositive (Post-modifier) →</strong> Noun-এর ঠিক পরে দুটি কমার (<span class="en">, ...,</span>) মাঝে অতিরিক্ত পরিচয় বা পদবি</li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Masud, a dedicated student, reads English grammar daily.</span></span>
+              <button type="button" class="speak-btn" data-speak="Masud, a dedicated student, reads English grammar daily.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">২</div>
+        <div class="rule-content">
+          <div class="rule-head">Pronoun Referencing (সর্বনামের অস্পষ্টতা দূর করার ৪টি সূত্র)</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>(১)</strong> একাধিক ব্যক্তি/বস্তু থাকলে পরের বাক্যে <span class="en">he/she/it/they</span> না লিখে নির্দিষ্ট Noun-টি (<span class="en">the boy, the teacher</span>) স্পষ্ট লিখুন।</li>
+              <li><strong>(২)</strong> Noun-এর লিঙ্গ ও বচন অনুযায়ী সঠিক Pronoun (<span class="en">he/she/it/they/this/these</span>) বসান।</li>
+              <li><strong>(৩)</strong> ব্যক্তি হলে <span class="en">who/whom/whose</span>, বস্তু বা ইতর প্রাণী হলে <span class="en">which/that</span> বসান।</li>
+              <li><strong>(৪)</strong> <span class="en">One</span> Subject হলে তার Possessive হিসেবে সর্বদা <span class="en">one's</span> বসে (<span class="en">his</span> নয়)।</li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">One should do one's duty properly.</span></span>
+              <button type="button" class="speak-btn" data-speak="One should do one's duty properly.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৩</div>
+        <div class="rule-content">
+          <div class="rule-head">Capitalization ও Punctuation (বিরাম চিহ্নের ৬টি গোল্ডেন রুলস)</div>
+          <div class="recall-target">
+            <ul class="clean-list">
+              <li><strong>Capital Letter:</strong> বাক্যের প্রথম অক্ষর, Proper Noun (ব্যক্তি-স্থান-নদী-পাহাড়-দেশ-জাতি-ধর্মগ্রন্থ), বার ও মাস, আল্লাহর নাম ও তাঁর সর্বনাম, <span class="en">'I'</span> এবং কোটেশনের প্রথম অক্ষর।</li>
+              <li><strong>Full Stop (.):</strong> Assertive, Imperative, Optative বাক্যের শেষে এবং সংক্ষিপ্ত ডিগ্রির (<span class="en">M.A., B.A.</span>) পরে।</li>
+              <li><strong>Comma (,):</strong> একই জাতীয় ৩+ শব্দের মাঝে, সম্বোধনের পরে, <span class="en">Yes/No/Well/However</span>-এর পরে, এবং Complex বাক্যে <span class="en">If/Though/Since/When</span> অংশটি প্রথমে থাকলে তার শেষে।</li>
+              <li><strong>Semicolon (;):</strong> দুটি স্বাধীন বাক্যের মাঝে Conjunction না থাকলে বা <span class="en">however, therefore, moreover</span> থাকলে তার আগে।</li>
+              <li><strong>Apostrophe ('):</strong> অক্ষর বিলুপ্ত করতে (<span class="en">don't, I'm</span>) ও অধিকার বোঝাতে (<span class="en">Karim's book, boys' school</span>)।</li>
+              <li><strong>Inverted Comma ("..."):</strong> বক্তার হুবহু কথা (Direct Speech) আটকে রাখতে।</li>
+            </ul>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">The teacher said, "Honesty is a great virtue."</span></span>
+              <button type="button" class="speak-btn" data-speak="The teacher said, Honesty is a great virtue.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৪</div>
+        <div class="rule-content">
+          <div class="rule-head">Word Formation (Prefix ও Suffix দিয়ে শব্দ রূপান্তরের সূত্র)</div>
+          <div class="recall-target">
+            <p class="rule-line"><span class="tag-label">বিপরীত শব্দ তৈরির Prefix:</span> <span class="en">un</span> (unhappy), <span class="en">in</span> (inactive), <span class="en">im</span> (impossible), <span class="en">il</span> (illegal), <span class="en">ir</span> (irregular), <span class="en">dis</span> (dishonest), <span class="en">mis</span> (misuse), <span class="en">non</span> (non-stop), <span class="en">de</span> (devalue)।</p>
+            <p class="rule-line"><span class="tag-label">Verb তৈরির Prefix ও Suffix:</span> শুরুতে/শেষে <span class="en">en</span> (<span class="en">enrich, enable, endanger, enlarge, ensure, shorten, weaken</span>), অথবা শেষে <span class="en">fy</span> (<span class="en">beautify, purify</span>), <span class="en">ize</span> (<span class="en">realize, memorize</span>)।</p>
+            <div class="example-box">
+              <span><span class="ex-label">উদা:</span> <span class="en">Success (N) → Succeed (V) → Successful (Adj) → Successfully (Adv)</span></span>
+              <button type="button" class="speak-btn" data-speak="Success, Succeed, Successful, Successfully.">শুনুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ১০ম মঞ্জিল ==================== -->
+    <section class="manzil-section" id="manzil-10" data-manzil="10">
+      <div class="manzil-banner">
+        <div>
+          <div class="manzil-meta">দিন ১০ • সবক: ১০ম মঞ্জিল (সাত-সবক: ৮ম–৯ম মঞ্জিল)</div>
+          <h2 class="manzil-title">১০ম মঞ্জিল: ১০০টি সর্বাধিক ব্যবহৃত Strong ও Weak Verbs (ছন্দ চার্ট)</h2>
+        </div>
+        <button type="button" class="mark-done-btn" data-done-btn="10">মুখস্থ সম্পন্ন চিহ্নিত করুন</button>
+      </div>
+
+      <div class="filter-bar" id="verb-filter-bar">
+        <button type="button" class="filter-btn active" data-vgroup="all">সব ১০০টি</button>
+        <button type="button" class="filter-btn" data-vgroup="A">গ্রুপ-ক: তিন রূপই এক (১৫টি)</button>
+        <button type="button" class="filter-btn" data-vgroup="B">গ্রুপ-খ: শেষের দুই রূপ এক (৩৫টি)</button>
+        <button type="button" class="filter-btn" data-vgroup="C">গ্রুপ-গ: স্বরবর্ণ ও -en (৩৫টি)</button>
+        <button type="button" class="filter-btn" data-vgroup="D">গ্রুপ-ঘ: কনফিউজিং জুটি (১৫টি)</button>
+      </div>
+
+      <div id="verbs-container"></div>
+    </section>
+
+    <!-- ==================== রুটিন ও ট্র্যাকার ==================== -->
+    <section class="manzil-section" id="manzil-routine" data-manzil="routine">
+      <div class="manzil-banner">
+        <div>
+          <div class="manzil-meta">দৈনিক আমল ও রিভিশন পরিকল্পনা</div>
+          <h2 class="manzil-title">পূর্ণাঙ্গ ১০ মঞ্জিল হিফজ ও খতম রুটিন (চেকলিস্ট)</h2>
+        </div>
+        <button type="button" class="mark-done-btn" id="btn-reset-progress">ট্র্যাকার রিসেট করুন</button>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">১</div>
+        <div class="rule-content">
+          <div class="rule-head">সবক (১০ দিনের টার্গেট)</div>
+          <p class="rule-line">প্রতিদিন আপনার নির্ধারিত ৩০ মিনিটের স্টাডি টাইমে মাত্র ১টি করে মঞ্জিল আওয়াজ করে তিলাওয়াতের সুরে মুখস্থ করুন। ১০ দিনে ১০টি মঞ্জিল সম্পূর্ণ মুখস্থ হয়ে যাবে।</p>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">২</div>
+        <div class="rule-content">
+          <div class="rule-head">সাত-সবক (দৈনিক দোহরানো)</div>
+          <p class="rule-line">প্রতিদিন নতুন মঞ্জিল শুরু করার আগে পূর্ববর্তী ২–৩টি মঞ্জিল না দেখে একবার দ্রুত পড়ে নিন। (উপরে <strong>তাসমি মোড</strong> চালু করে পরীক্ষা দিন।)</p>
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <div class="ayat-badge">৩</div>
+        <div class="rule-content">
+          <div class="rule-head">আমুখতা ও এক দাঁড়ানোতে তাসমি</div>
+          <p class="rule-line">১০ দিনে পুরো মুসহাফ মুখস্থ শেষ হওয়ার পর, প্রতি সপ্তাহে একদিন ১ম মঞ্জিল থেকে ১০ম মঞ্জিল পর্যন্ত এক দাঁড়ানোতে ২৫–৩০ মিনিটে পুরোটা তিলাওয়াতের মতো না দেখে শুনিয়ে দিন।</p>
+        </div>
+      </div>
+
+      <h3 class="sub-heading">১০ দিনের দৈনিক হিফজ ও তাসমি ট্র্যাকার (স্বয়ংক্রিয়ভাবে সেভ হয়)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 12%;">দিন</th>
+              <th style="width: 34%;">নতুন সবক (মঞ্জিল)</th>
+              <th style="width: 24%;">সাত-সবক (আগের পড়া)</th>
+              <th style="width: 10%; text-align: center;">সবক</th>
+              <th style="width: 10%; text-align: center;">সাত-সবক</th>
+              <th style="width: 10%; text-align: center;">তাসমি</th>
+            </tr>
+          </thead>
+          <tbody id="tracker-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="bottom-nav" id="bottom-nav">
+      <button type="button" class="nav-step-btn" id="btn-prev">← পূর্ববর্তী মঞ্জিল</button>
+      <button type="button" class="nav-step-btn" id="btn-next">পরবর্তী মঞ্জিল →</button>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'qawaidul_englishiyyah_hifz_v1';
+
+      const MANZILS = [
+        { id: '1', short: '১ম মঞ্জিল', day: 'দিন ১', topic: 'Parts of Speech', sat: '—' },
+        { id: '2', short: '২য় মঞ্জিল', day: 'দিন ২', topic: 'Tense (১২টি সূত্র)', sat: '১ম মঞ্জিল' },
+        { id: '3', short: '৩য় মঞ্জিল', day: 'দিন ৩', topic: 'Right Form of Verbs', sat: '১ম–২য় মঞ্জিল' },
+        { id: '4', short: '৪র্থ মঞ্জিল', day: 'দিন ৪', topic: 'Subject-Verb Agreement', sat: '২য়–৩য় মঞ্জিল' },
+        { id: '5', short: '৫ম মঞ্জিল', day: 'দিন ৫', topic: 'Voice ও Narration', sat: '৩য়–৪র্থ মঞ্জিল' },
+        { id: '6', short: '৬ষ্ঠ মঞ্জিল', day: 'দিন ৬', topic: 'Transformation ও Degree', sat: '৪র্থ–৫ম মঞ্জিল' },
+        { id: '7', short: '৭ম মঞ্জিল', day: 'দিন ৭', topic: 'Preposition, Article ও Tag', sat: '৫ম–৬ষ্ঠ মঞ্জিল' },
+        { id: '8', short: '৮ম মঞ্জিল', day: 'দিন ৮', topic: 'Completing, Connectors, WH', sat: '৬ষ্ঠ–৭ম মঞ্জিল' },
+        { id: '9', short: '৯ম মঞ্জিল', day: 'দিন ৯', topic: 'Modifiers, Punctuation', sat: '৭ম–৮ম মঞ্জিল' },
+        { id: '10', short: '১০ম মঞ্জিল', day: 'দিন ১০', topic: '১০০টি Strong ও Weak Verbs', sat: '৮ম–৯ম মঞ্জিল' },
+        { id: 'routine', short: 'রুটিন ও ট্র্যাকার', day: 'খতম', topic: 'পূর্ণাঙ্গ খতম (১ম–১০ম)', sat: 'এক দাঁড়ানোতে ২৫–৩০ মি.' }
+      ];
+
+      const VERB_GROUPS = [
+        {
+          key: 'A',
+          title: 'গ্রুপ-ক: তিন রূপই এক (V1 = V2 = V3 — ১৫টি)',
+          items: [
+            ['১', 'Cut – Cut – Cut', 'কাটা'], ['২', 'Put – Put – Put', 'রাখা'], ['৩', 'Shut – Shut – Shut', 'বন্ধ করা'],
+            ['৪', 'Hit – Hit – Hit', 'আঘাত করা'], ['৫', 'Hurt – Hurt – Hurt', 'আঘাত দেওয়া'], ['৬', 'Cost – Cost – Cost', 'খরচ হওয়া'],
+            ['৭', 'Let – Let – Let', 'অনুমতি দেওয়া'], ['৮', 'Set – Set – Set', 'স্থাপন করা'], ['৯', 'Spread – Spread – Spread', 'ছড়ানো'],
+            ['১০', 'Broadcast – Broadcast – Broadcast', 'সম্প্রচার করা'], ['১১', 'Burst – Burst – Burst', 'ফেটে পড়া'], ['১২', 'Cast – Cast – Cast', 'নিক্ষেপ করা'],
+            ['১৩', 'Quit – Quit – Quit', 'ত্যাগ করা'], ['১৪', 'Split – Split – Split', 'চিরে ফেলা'], ['১৫', 'Read (রিড) – Read (রেড) – Read (রেড)', 'পড়া']
+          ]
+        },
+        {
+          key: 'B',
+          title: 'গ্রুপ-খ: শেষের দুই রূপ এক (V2 = V3 — ৩৫টি)',
+          items: [
+            ['১৬', 'Bring – Brought – Brought', 'আনা'], ['১৭', 'Buy – Bought – Bought', 'কেনা'], ['১৮', 'Catch – Caught – Caught', 'ধরা'],
+            ['১৯', 'Fight – Fought – Fought', 'যুদ্ধ করা'], ['২০', 'Seek – Sought – Sought', 'খোঁজা'], ['২১', 'Teach – Taught – Taught', 'শেখানো'],
+            ['২২', 'Think – Thought – Thought', 'চিন্তা করা'], ['২৩', 'Build – Built – Built', 'নির্মাণ করা'], ['২৪', 'Send – Sent – Sent', 'পাঠানো'],
+            ['২৫', 'Spend – Spent – Spent', 'ব্যয় করা'], ['২৬', 'Lend – Lent – Lent', 'ধার দেওয়া'], ['২৭', 'Bend – Bent – Bent', 'বাঁকানো'],
+            ['২৮', 'Keep – Kept – Kept', 'রাখা'], ['২৯', 'Sleep – Slept – Slept', 'ঘুমানো'], ['৩০', 'Weep – Wept – Wept', 'কাঁদা'],
+            ['৩১', 'Sweep – Swept – Swept', 'ঝাড়ু দেওয়া'], ['৩২', 'Feel – Felt – Felt', 'অনুভব করা'], ['৩৩', 'Leave – Left – Left', 'ত্যাগ করা'],
+            ['৩৪', 'Meet – Met – Met', 'সাক্ষাৎ করা'], ['৩৫', 'Lead – Led – Led', 'পরিচালনা করা'], ['৩৬', 'Feed – Fed – Fed', 'খাওয়ানো'],
+            ['৩৭', 'Hold – Held – Held', 'ধরে রাখা'], ['৩৮', 'Find – Found – Found', 'খুঁজে পাওয়া'], ['৩৯', 'Bind – Bound – Bound', 'বাঁধা'],
+            ['৪০', 'Tell – Told – Told', 'বলা'], ['৪১', 'Sell – Sold – Sold', 'বিক্রি করা'], ['৪২', 'Pay – Paid – Paid', 'পরিশোধ করা'],
+            ['৪৩', 'Say – Said – Said', 'বলা'], ['৪৪', 'Make – Made – Made', 'তৈরি করা'], ['৪৫', 'Have/Has – Had – Had', 'থাকা'],
+            ['৪৬', 'Hear – Heard – Heard', 'শোনা'], ['৪৭', 'Stand – Stood – Stood', 'দাঁড়ানো'], ['৪৮', 'Understand – Understood – Understood', 'বোঝা'],
+            ['৪৯', 'Win – Won – Won', 'জয়লাভ করা'], ['৫০', 'Lose – Lost – Lost', 'হারানো']
+          ]
+        },
+        {
+          key: 'C',
+          title: 'গ্রুপ-গ: স্বরবর্ণ পরিবর্তন ও -en যুক্ত (V1 ≠ V2 ≠ V3 — ৩৫টি)',
+          items: [
+            ['৫১', 'Begin – Began – Begun', 'শুরু করা'], ['৫২', 'Drink – Drank – Drunk', 'পান করা'], ['৫৩', 'Ring – Rang – Rung', 'বাজানো'],
+            ['৫৪', 'Sing – Sang – Sung', 'গান গাওয়া'], ['৫৫', 'Sink – Sank – Sunk', 'ডুবে যাওয়া'], ['৫৬', 'Swim – Swam – Swum', 'সাঁতার কাটা'],
+            ['৫৭', 'Run – Ran – Run', 'দৌড়ানো'], ['৫৮', 'Come – Came – Come', 'আসা'], ['৫৯', 'Become – Became – Become', 'হওয়া'],
+            ['৬০', 'Break – Broke – Broken', 'ভাঙা'], ['৬১', 'Speak – Spoke – Spoken', 'কথা বলা'], ['৬২', 'Steal – Stole – Stolen', 'চুরি করা'],
+            ['৬৩', 'Choose – Chose – Chosen', 'পছন্দ করা'], ['৬৪', 'Freeze – Froze – Frozen', 'জমে যাওয়া'], ['৬৫', 'Wake – Woke – Woken', 'জাগা'],
+            ['৬৬', 'Write – Wrote – Written', 'লেখা'], ['৬৭', 'Drive – Drove – Driven', 'চালানো'], ['৬৮', 'Ride – Rode – Ridden', 'চড়া'],
+            ['৬৯', 'Rise – Rose – Risen', 'ওঠা'], ['৭০', 'Arise – Arose – Arisen', 'উদয় হওয়া'], ['৭১', 'Give – Gave – Given', 'দেওয়া'],
+            ['৭২', 'Forgive – Forgave – Forgiven', 'ক্ষমা করা'], ['৭৩', 'Take – Took – Taken', 'নেওয়া'], ['৭৪', 'Mistake – Mistook – Mistaken', 'ভুল করা'],
+            ['৭৫', 'Shake – Shook – Shaken', 'নাড়ানো'], ['৭৬', 'Eat – Ate – Eaten', 'খাওয়া'], ['৭৭', 'Fall – Fell – Fallen', 'পতিত হওয়া'],
+            ['৭৮', 'Beat – Beat – Beaten', 'প্রহার করা'], ['৭৯', 'Bite – Bit – Bitten', 'কামড়ানো'], ['৮০', 'Hide – Hid – Hidden', 'লুকানো'],
+            ['৮১', 'Forget – Forgot – Forgotten', 'ভুলে যাওয়া'], ['৮২', 'Get – Got – Got/Gotten', 'পাওয়া'], ['৮৩', 'Know – Knew – Known', 'জানা'],
+            ['৮৪', 'Grow – Grew – Grown', 'জন্মানো'], ['৮৫', 'Throw – Threw – Thrown', 'নিক্ষেপ করা']
+          ]
+        },
+        {
+          key: 'D',
+          title: 'গ্রুপ-ঘ: ফ্লাই-ফ্লো, ডু-ডিড ও কনফিউজিং জুটি (১৫টি)',
+          items: [
+            ['৮৬', 'Fly – Flew – Flown', 'উড়া'], ['৮৭', 'Blow – Blew – Blown', 'প্রবাহিত হওয়া'], ['৮৮', 'Draw – Drew – Drawn', 'আঁকা/টানা'],
+            ['৮৯', 'Show – Showed – Shown', 'দেখানো'], ['৯০', 'See – Saw – Seen', 'দেখা'], ['৯১', 'Go – Went – Gone', 'যাওয়া'],
+            ['৯২', 'Do – Did – Done', 'করা'], ['৯৩', 'Be (am/is/are) – Was/Were – Been', 'হওয়া'], ['৯৪', 'Bear – Bore – Borne / Born', 'বহন / জন্মগ্রহণ'],
+            ['৯৫', 'Tear – Tore – Torn', 'ছিঁড়ে ফেলা'], ['৯৬', 'Wear – Wore – Worn', 'পরিধান করা'], ['৯৭', 'Swear – Swore – Sworn', 'শপথ করা'],
+            ['৯৮', 'Lie – Lay – Lain', 'শুয়ে থাকা'], ['৯৯', 'Lay – Laid – Laid', 'ডিম পাড়া / কিছু রাখা'], ['১০০', 'Hang – Hung / Hanged', 'ঝুলানো / ফাঁসি দেওয়া']
+          ]
+        }
+      ];
+
+      let state = {
+        activeTab: '1',
+        recallMode: false,
+        showAll: false,
+        fontSize: 16,
+        verbFilter: 'all',
+        tracker: {}
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === 'object') {
+              state = Object.assign(state, parsed);
+            }
+          }
+        } catch (e) {}
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      function toBanglaDigits(num) {
+        const map = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+        return String(num).replace(/\d/g, d => map[Number(d)]);
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+      }
+
+      function speakEnglish(text) {
+        if (!('speechSynthesis' in window)) {
+          showToast('এই ব্রাউজারে অডিও উচ্চারণ সমর্থিত নয়।');
+          return;
+        }
+        try {
+          window.speechSynthesis.cancel();
+          const clean = text.replace(/\(.*?\)/g, '').replace(/–/g, ', ').replace(/\//g, ', ');
+          const u = new SpeechSynthesisUtterance(clean);
+          u.lang = 'en-US';
+          u.rate = 0.88;
+          window.speechSynthesis.speak(u);
+        } catch (e) {
+          showToast('উচ্চারণ চালু করা যায়নি।');
+        }
+      }
+
+      function getTrackerRow(id) {
+        if (!state.tracker[id]) {
+          state.tracker[id] = { sobok: false, sat: false, tasmi: false };
+        }
+        return state.tracker[id];
+      }
+
+      function renderNav() {
+        const nav = document.getElementById('manzil-nav');
+        nav.innerHTML = '';
+        MANZILS.forEach(m => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'nav-pill';
+          if (!state.showAll && state.activeTab === m.id) btn.classList.add('active');
+          const row = getTrackerRow(m.id);
+          if (m.id !== 'routine' && row.sobok) {
+            btn.classList.add('done-pill');
+            btn.innerHTML = '<span class="done-dot"></span>' + m.short;
+          } else {
+            btn.textContent = m.short;
+          }
+          btn.addEventListener('click', () => {
+            state.showAll = false;
+            state.activeTab = m.id;
+            saveState();
+            updateUI();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+          nav.appendChild(btn);
+        });
+      }
+
+      function renderVerbs() {
+        const container = document.getElementById('verbs-container');
+        container.innerHTML = '';
+        VERB_GROUPS.forEach(group => {
+          if (state.verbFilter !== 'all' && state.verbFilter !== group.key) return;
+          const h3 = document.createElement('h3');
+          h3.className = 'sub-heading';
+          h3.textContent = group.title;
+          container.appendChild(h3);
+
+          const wrap = document.createElement('div');
+          wrap.className = 'table-wrap';
+          const table = document.createElement('table');
+          table.innerHTML = '<thead><tr><th style="width:10%;">ক্রম</th><th style="width:52%;">V1 – V2 – V3</th><th style="width:24%;">বাংলা অর্থ</th><th style="width:14%;">উচ্চারণ</th></tr></thead>';
+          const tbody = document.createElement('tbody');
+          group.items.forEach(([num, forms, meaning]) => {
+            const tr = document.createElement('tr');
+            tr.innerHTML =
+              '<td><strong>' + num + '</strong></td>' +
+              '<td class="recall-target"><span class="en">' + forms + '</span></td>' +
+              '<td class="recall-target">' + meaning + '</td>' +
+              '<td><button type="button" class="speak-btn" data-speak="' + forms.replace(/"/g, '') + '">শুনুন</button></td>';
+            tbody.appendChild(tr);
+          });
+          table.appendChild(tbody);
+          wrap.appendChild(table);
+          container.appendChild(wrap);
+        });
+      }
+
+      function renderTracker() {
+        const tbody = document.getElementById('tracker-tbody');
+        tbody.innerHTML = '';
+        MANZILS.forEach(m => {
+          const row = getTrackerRow(m.id);
+          const tr = document.createElement('tr');
+          tr.innerHTML =
+            '<td><strong>' + m.day + '</strong></td>' +
+            '<td>' + m.short + ' — ' + m.topic + '</td>' +
+            '<td>' + m.sat + '</td>' +
+            '<td style="text-align:center;"><input type="checkbox" class="track-chk" data-tid="' + m.id + '" data-field="sobok"' + (row.sobok ? ' checked' : '') + '></td>' +
+            '<td style="text-align:center;"><input type="checkbox" class="track-chk" data-tid="' + m.id + '" data-field="sat"' + (row.sat ? ' checked' : '') + '></td>' +
+            '<td style="text-align:center;"><input type="checkbox" class="track-chk" data-tid="' + m.id + '" data-field="tasmi"' + (row.tasmi ? ' checked' : '') + '></td>';
+          tbody.appendChild(tr);
+        });
+      }
+
+      function updateProgress() {
+        let doneCount = 0;
+        let nextTodo = null;
+        for (let i = 1; i <= 10; i++) {
+          const r = getTrackerRow(String(i));
+          if (r.sobok) doneCount++;
+          else if (!nextTodo) nextTodo = MANZILS[i - 1].short;
+        }
+        document.getElementById('progress-label').innerHTML =
+          '<strong>হিফজ অগ্রগতি:</strong> ' + toBanglaDigits(doneCount) + ' / ১০ মঞ্জিল সম্পন্ন';
+        document.getElementById('progress-fill').style.width = (doneCount * 10) + '%';
+        document.getElementById('today-hint').textContent = nextTodo
+          ? 'পরবর্তী সবক: ' + nextTodo
+          : 'মাশাআল্লাহ! ১০ মঞ্জিল সম্পন্ন — সাপ্তাহিক তাসমি চালিয়ে যান';
+
+        document.querySelectorAll('[data-done-btn]').forEach(btn => {
+          const id = btn.getAttribute('data-done-btn');
+          const done = getTrackerRow(id).sobok;
+          btn.classList.toggle('is-done', done);
+          btn.textContent = done ? '✓ মুখস্থ সম্পন্ন' : 'মুখস্থ সম্পন্ন চিহ্নিত করুন';
+        });
+      }
+
+      function updateUI() {
+        document.documentElement.style.setProperty('--base-font', state.fontSize + 'px');
+        document.body.classList.toggle('recall-mode', state.recallMode);
+        document.body.classList.toggle('show-all', state.showAll);
+
+        document.getElementById('btn-recall').classList.toggle('btn-active', state.recallMode);
+        document.getElementById('btn-show-all').classList.toggle('btn-active', state.showAll);
+
+        document.querySelectorAll('.manzil-section').forEach(sec => {
+          sec.classList.toggle('visible', sec.getAttribute('data-manzil') === state.activeTab);
+        });
+
+        const idx = MANZILS.findIndex(m => m.id === state.activeTab);
+        const bottomNav = document.getElementById('bottom-nav');
+        bottomNav.style.display = state.showAll ? 'none' : 'flex';
+        document.getElementById('btn-prev').disabled = idx <= 0;
+        document.getElementById('btn-next').disabled = idx >= MANZILS.length - 1;
+
+        renderNav();
+        updateProgress();
+      }
+
+      // Event Listeners
+      document.getElementById('btn-recall').addEventListener('click', () => {
+        state.recallMode = !state.recallMode;
+        document.querySelectorAll('.revealed').forEach(el => el.classList.remove('revealed'));
+        saveState();
+        updateUI();
+        showToast(state.recallMode ? 'তাসমি মোড চালু — ক্লিক করে উত্তর যাচাই করুন' : 'তাসমি মোড বন্ধ করা হয়েছে');
+      });
+
+      let allRevealed = false;
+      document.getElementById('btn-reveal-all').addEventListener('click', () => {
+        allRevealed = !allRevealed;
+        document.querySelectorAll('.rule-card, tbody tr').forEach(el => {
+          el.classList.toggle('revealed', allRevealed);
+        });
+      });
+
+      document.getElementById('btn-show-all').addEventListener('click', () => {
+        state.showAll = !state.showAll;
+        saveState();
+        updateUI();
+      });
+
+      document.getElementById('btn-font-inc').addEventListener('click', () => {
+        state.fontSize = Math.min(22, state.fontSize + 1);
+        saveState();
+        updateUI();
+      });
+
+      document.getElementById('btn-font-dec').addEventListener('click', () => {
+        state.fontSize = Math.max(13, state.fontSize - 1);
+        saveState();
+        updateUI();
+      });
+
+      document.getElementById('btn-print').addEventListener('click', () => {
+        window.print();
+      });
+
+      document.getElementById('btn-prev').addEventListener('click', () => {
+        const idx = MANZILS.findIndex(m => m.id === state.activeTab);
+        if (idx > 0) {
+          state.activeTab = MANZILS[idx - 1].id;
+          saveState();
+          updateUI();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      });
+
+      document.getElementById('btn-next').addEventListener('click', () => {
+        const idx = MANZILS.findIndex(m => m.id === state.activeTab);
+        if (idx < MANZILS.length - 1) {
+          state.activeTab = MANZILS[idx + 1].id;
+          saveState();
+          updateUI();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      });
+
+      document.getElementById('verb-filter-bar').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-vgroup]');
+        if (!btn) return;
+        state.verbFilter = btn.getAttribute('data-vgroup');
+        document.querySelectorAll('#verb-filter-bar .filter-btn').forEach(b => {
+          b.classList.toggle('active', b === btn);
+        });
+        renderVerbs();
+      });
+
+      document.getElementById('btn-reset-progress').addEventListener('click', () => {
+        state.tracker = {};
+        saveState();
+        renderTracker();
+        updateUI();
+        showToast('হিফজ ট্র্যাকার নতুন করে শুরু করা হয়েছে।');
+      });
+
+      // Delegated events for speak buttons, done buttons, recall reveal, and tracker checkboxes
+      document.addEventListener('click', (e) => {
+        const speakBtn = e.target.closest('[data-speak]');
+        if (speakBtn) {
+          e.stopPropagation();
+          speakEnglish(speakBtn.getAttribute('data-speak'));
+          return;
+        }
+
+        const doneBtn = e.target.closest('[data-done-btn]');
+        if (doneBtn) {
+          const id = doneBtn.getAttribute('data-done-btn');
+          const row = getTrackerRow(id);
+          row.sobok = !row.sobok;
+          saveState();
+          renderTracker();
+          updateUI();
+          showToast(row.sobok ? 'মাশাআল্লাহ! সবক সম্পন্ন হিসেবে সংরক্ষিত হয়েছে।' : 'সম্পন্ন চিহ্ন সরানো হয়েছে।');
+          return;
+        }
+
+        if (state.recallMode) {
+          const card = e.target.closest('.rule-card, tbody tr');
+          if (card) {
+            card.classList.toggle('revealed');
+          }
+        }
+      });
+
+      document.addEventListener('change', (e) => {
+        if (e.target.classList.contains('track-chk')) {
+          const id = e.target.getAttribute('data-tid');
+          const field = e.target.getAttribute('data-field');
+          const row = getTrackerRow(id);
+          row[field] = e.target.checked;
+          saveState();
+          updateUI();
+        }
+      });
+
+      // Init
+      loadState();
+      renderVerbs();
+      renderTracker();
+      updateUI();
+    })();
+  </script>
+</body>
+</html>
